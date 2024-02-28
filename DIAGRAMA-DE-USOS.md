@@ -1,0 +1,13 @@
+![almacen](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/3f17ae14-5568-4eee-a5c2-74f658d3307e)
+
+
+![1](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/0c965ac5-9ad7-45ba-b8d1-d7b69f32a67a)
+
+
+![comprar](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/9824cf8c-3409-4e54-96db-452664dbf887)
+
+
+![gastos y ganancias](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/0a6ab61a-e7bb-4de6-8eb2-febf6465b1e7)
+
+
+![vender](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/bbeb43ac-39d7-4310-a817-eb05a40080d7)
