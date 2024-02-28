@@ -1,0 +1,1 @@
+Desarrollo de aplicativo para llevar el inventario de una tienda, almacén u otro local comercial que lo amerite, en este podremos encontrar campos como id, producto, descripción, valor de ingreso y salida, igualmente, se pretende crear ventanas de emergencia cuando los productos necesiten rotación o se estén agotando en el inventario.
