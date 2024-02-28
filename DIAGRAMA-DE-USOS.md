@@ -1,3 +1,10 @@
+A continuación se realizan esquemas o diagramas para representar las funcionalidades y las vistas que se proponen para el aplicativo de control de almacén. 
+
+
+
+
+
+
 ![almacen](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/3f17ae14-5568-4eee-a5c2-74f658d3307e)
 
 
