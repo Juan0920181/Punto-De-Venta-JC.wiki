@@ -1,4 +1,4 @@
-formulador de preguntas Daniel
+Formulador de preguntas Daniel
 
 
 1- ¡cuando se ingresan los productos como se identifican los tipos de productos?
