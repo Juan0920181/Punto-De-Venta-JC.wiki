@@ -2,6 +2,7 @@ A continuación se realizan esquemas o diagramas para representar las funcionali
 
 
 
+Perspectiva general de la propuesta del aplicativo
 
 
 
