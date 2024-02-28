@@ -2,11 +2,14 @@ A continuación se realizan esquemas o diagramas para representar las funcionali
 
 
 
-Perspectiva general de la propuesta del aplicativo
+Vista general de la propuesta del aplicativo
 
 
 
 ![almacen](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/3f17ae14-5568-4eee-a5c2-74f658d3307e)
+
+
+Actualización de inventario
 
 
 ![1](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/0c965ac5-9ad7-45ba-b8d1-d7b69f32a67a)
