@@ -18,7 +18,8 @@ Actualización de inventario
 Compras
 
 
-![comprar](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/9824cf8c-3409-4e54-96db-452664dbf887)
+![ultima de comprar](https://github.com/Juan0920181/Punto-De-Venta-JC/assets/159969750/6090dbd3-53ab-4218-8e8d-9ad0844432aa)
+
 
 
 Gastos y ganancias
