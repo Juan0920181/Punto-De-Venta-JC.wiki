@@ -1,3 +1,5 @@
+PMV (Producto Mínimo Viable) producto de requerimientos indispensable para una entrega inicial del aplicativo (ingresar, vender, comprar)
+
 En la aplicación diseñada para la administración y manejo de inventario del almacén propuesto, inicialmente se requiere las vistas de login, en las cuales se permite ingresar al aplicativo y dependiendo de los permisos que le asigne el administrador de la aplicación este a su vez deja modificar ciertos caracteres propios del tipo de cliente, precios de productos y totales a cobrar y el tipo de vista en la que se encuentra el vendedor, de igual manera el administrador o propietario tiene toda la autonomía en modificar inventarios y enviar ordenes de compra y venta tanto a proveedores como consumidores finales del local comercial al cual va dirigido el proyecto.
 
 
